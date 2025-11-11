@@ -1,0 +1,25 @@
+Api ne handle karvi e must che 
+aa avadvi j apde 
+
+chai aur code ni free website mathi API levi 
+and thodak project ma use karvi , if it useble
+
+website: freeApi.app
+url: https://freeapi.app/
+anothor: https://api.freeapi.app/
+anothor: json foramator -- api key ne jova or run karva 
+
+
+also learn hoe to create own API keys 
+bija ni api nai 
+in shaort badhu sikhi levi jethi stock app ma khud ni api key use kari saki bhai
+
+
+whenever we need request library then 
+import request
+
+
+most chalange face is we use multiple libray and function
+to tethi apdi file kok ne api to tene abdhu install karvu padse 
+to apde tenu solution pan find karava nu 
+
